@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medi.nakh8201.workers.dev/sitemap.xml
